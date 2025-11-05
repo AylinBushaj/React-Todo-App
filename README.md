@@ -28,25 +28,7 @@ Yeni görev ekleyebilir, tamamlananları işaretleyebilir, filtreleyebilir ve si
 | [CSS / TodoMVC Theme](https://todomvc.com/) | Arayüz tasarımı ve stiller |
 
 ---
-
-## 📂 Proje Yapısı
-
-
-📁 todoapp/
-│
-├── 📁 src/
-│ ├── 📁 components/
-│ │ ├── TodoItem.jsx # Tek bir görevi temsil eder
-│ │ └── TodoList.jsx # Görev listesini render eder
-│ ├── App.jsx # Uygulamanın ana bileşeni
-│ ├── main.jsx # React uygulamasını DOM'a bağlar
-│ └── index.css / App.css # Uygulama stilleri
-│
-├── index.html
-├── package.json
-├── vite.config.js
-└── README.md
-
+<img width="1400" height="796" alt="Ekran Resmi 2025-11-05 12 03 42" src="https://github.com/user-attachments/assets/3c58ab37-8734-4e5d-a227-57abe59624c7" />
 
 ---
 
@@ -56,7 +38,13 @@ Yeni görev ekleyebilir, tamamlananları işaretleyebilir, filtreleyebilir ve si
 ```bash
 git clone https://github.com/kullaniciadi/todoapp.git
 cd todoapp
+```
+### 2️⃣ Bağımlılıkları Yükle
+```bash
 npm install
+```
+### 3️⃣ Geliştirme Sunucusunu Başlat
+```bash
 npm run dev
 
 ````
